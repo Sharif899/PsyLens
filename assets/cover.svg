@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdfbf6"/><stop offset="0.55" stop-color="#eef7f4"/><stop offset="1" stop-color="#f7ecd4"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="0.42" cy="0.4" r="0.75">
+      <stop offset="0" stop-color="#7fe3d8"/><stop offset="0.45" stop-color="#0d7a80"/><stop offset="0.8" stop-color="#d99a35"/><stop offset="1" stop-color="#7a4d12"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="0.5" stop-color="#bfe8e2" stop-opacity="0.55"/><stop offset="1" stop-color="#e8b45a" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12808a"/><stop offset="1" stop-color="#07333a"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#17323a" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <ellipse cx="930" cy="500" rx="330" ry="52" fill="#17323a" opacity="0.12"/>
+  <g transform="rotate(-4 900 470)" filter="url(#soft)">
+    <rect x="640" y="420" width="520" height="150" rx="14" fill="#ffffff"/>
+    <rect x="680" y="452" width="300" height="16" rx="8" fill="#cfd8d4"/>
+    <rect x="680" y="486" width="380" height="16" rx="8" fill="#e2e8e4"/>
+    <rect x="680" y="520" width="220" height="16" rx="8" fill="#cfd8d4"/>
+    <text x="1010" y="538" font-family="Georgia, serif" font-size="34" fill="#0d5c63">9700</text>
+  </g>
+  <g filter="url(#soft)">
+    <path d="M640 300 Q900 90 1160 300 Q900 510 640 300 Z" fill="url(#glass)" stroke="#0d7a80" stroke-opacity="0.35" stroke-width="3"/>
+    <circle cx="900" cy="300" r="118" fill="url(#iris)"/>
+    <circle cx="900" cy="300" r="52" fill="#10181c"/>
+    <circle cx="862" cy="258" r="26" fill="#ffffff" opacity="0.9"/>
+    <circle cx="940" cy="340" r="12" fill="#ffffff" opacity="0.55"/>
+  </g>
+  <text x="80" y="300" font-family="Georgia, serif" font-weight="bold" font-size="128" fill="url(#title)">PsyLens</text>
+  <rect x="86" y="330" width="180" height="6" rx="3" fill="#d99a35"/>
+  <text x="84" y="392" font-family="Georgia, serif" font-size="36" fill="#0d5c63">Reads everyday paper with care.</text>
+  <text x="84" y="448" font-family="Georgia, serif" font-size="27" fill="#5a6b70">Local VisionPsy2 reading for receipts,</text>
+  <text x="84" y="488" font-family="Georgia, serif" font-size="27" fill="#5a6b70">price boards and meters.</text>
+</svg>
