@@ -1,0 +1,9 @@
+case_id,category,status,outcome,matched,missed,confidence,latency_ms,cached
+clear_receipt,clear,queued,refused,,shop_name total,0.0,,False
+blurry_receipt,blurry,queued,refused,,total,0.0,,False
+incomplete_receipt,incomplete,queued,refused,,,0.0,,False
+rotated_receipt,rotated,queued,refused,,total,0.0,,False
+glare_prices,glare,queued,refused,,rice_price,0.0,,False
+confusing_receipt,confusing,queued,refused,,total,0.0,,False
+clear_meter,clear,queued,refused,,reading,0.0,,False
+blank_notice,incomplete,queued,refused,,,0.0,,False
