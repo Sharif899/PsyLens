@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psylens"
+version = "0.1.0"
+description = "Prototype harness for local VisionPsy2 reading of everyday paper"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10"]
+
+[tool.setuptools.packages.find]
+include = ["psylens*"]
